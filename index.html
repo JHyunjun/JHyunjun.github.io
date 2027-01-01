@@ -25,6 +25,7 @@ header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);border-b
 @media (max-width:740px){html{scroll-padding-top:72px}.nav{min-height:60px;gap:14px}.menu-toggle{display:block}.nav-contact{margin-left:auto;padding:6px 12px;font-size:12px}.nav-list{display:none}.nav-list.open{display:flex;position:absolute;top:60px;left:0;right:0;padding:22px var(--gutter);flex-direction:column;align-items:flex-start;background:white;border-bottom:1px solid #ddd;gap:18px;box-shadow:0 8px 16px rgba(0,0,0,.06)}.hero{padding-top:55px}.hero-grid{grid-template-columns:1fr;gap:38px}.name-line{margin-bottom:20px}.hero h1{font-size:clamp(50px,12vw,87px)}.hero-card{min-height:280px;padding:25px 22px}.card-title{font-size:34px;margin:30px 0}.hero-summary{margin-top:23px}.hero-bottom{grid-template-columns:repeat(2,1fr);row-gap:22px;margin-top:45px;padding:26px 0 29px}.bio-grid,.contact-grid{grid-template-columns:1fr;gap:40px}.cred{gap:15px}.focus-grid{grid-template-columns:1fr}.focus{min-height:180px;padding:25px 21px}.feature{min-height:auto;padding:25px 20px}.featured-grid{grid-template-columns:1fr;gap:12px}.feature:nth-child(3){min-height:auto;grid-column:auto}.feature h3{font-size:25px;margin-top:14px}.controls{align-items:flex-start;flex-direction:column;gap:12px}.archive-tools{width:100%}.search-field{width:auto;flex:1}.archive-row{grid-template-columns:1fr auto;gap:4px 8px;padding:22px 0}.row-year{grid-column:1;grid-row:1;font-size:12px}.row-tag{grid-row:1;grid-column:2;justify-self:end;font-size:10px;padding:5px 8px}.row-body{grid-column:1/-1;grid-row:2;padding-top:8px}.row-meta{font-size:12px}.archive-row h3{font-size:20px}.patents-section{padding-top:14px}.speaking{grid-template-columns:1fr;gap:12px;margin-bottom:42px}.awards-grid{grid-template-columns:1fr;gap:0}.award-row{grid-template-columns:75px 1fr;gap:15px}.award-row .row-year{font-size:12px}.other{grid-template-columns:1fr;gap:35px}.contact .contact-links{gap:14px}}
 @media(max-width:380px){.nav{gap:8px}.brand{font-size:16px}.nav-contact{padding:6px 9px}.menu-toggle{font-size:12px}.hero h1{font-size:clamp(45px,12.1vw,50px)}.filter{padding:9px 10px}.search-field{padding:8px 9px}.year-select{max-width:98px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+.hero-bottom{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}.blog-metric strong{white-space:nowrap}.writing-section{padding:36px 0;background:#fff}.writing-card{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(25px,6vw,80px);align-items:center;border:1px solid #dededb;background:#f5f5f3;border-radius:8px;padding:clamp(25px,4.4vw,57px)}.writing-stat{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px}.writing-stat strong{font-size:clamp(70px,10vw,125px);line-height:.94;letter-spacing:-.085em;font-weight:680;color:#141414}.writing-stat span{font-size:17px;font-weight:620;letter-spacing:-.03em}.writing-stat small{font-size:13px;color:#777}.writing-copy h2{font-size:clamp(34px,4.5vw,52px);margin-bottom:15px;letter-spacing:-.058em}.writing-copy p:not(.kicker){font-size:clamp(15px,1.7vw,19px);line-height:1.62;color:#525252;max-width:620px}.writing-copy .btn{margin-top:23px}.writing-copy .kicker{margin-bottom:13px}.nav-list{gap:clamp(14px,2vw,28px)}@media(max-width:900px) and (min-width:741px){.nav-list{gap:10px;font-size:12px}.nav{gap:12px}.nav-contact{font-size:12px;padding:7px 12px}.brand{font-size:17px}.hero-bottom{gap:10px}.metric strong{font-size:34px}.metric span{font-size:12px}}@media(max-width:740px){.hero-bottom{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}.blog-metric{grid-column:1/-1;display:flex;align-items:baseline;gap:15px;padding-bottom:18px;border-bottom:1px solid #cececa}.blog-metric strong{font-size:46px}.blog-metric span{max-width:none}.writing-section{padding:24px 0}.writing-card{grid-template-columns:1fr;gap:22px;padding:25px}.writing-stat strong{font-size:84px}.writing-stat{padding-bottom:22px;border-bottom:1px solid #cececa}.writing-copy .btn{margin-top:18px}.nav-list.open{gap:18px}}
 </style>
 </head>
 <body>
@@ -33,7 +34,7 @@ header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);border-b
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="Hyunjun Jang homepage">Hyunjun Jang.</a>
     <nav class="nav-list" id="navigation" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#honors">Honors &amp; talks</a>
+      <a href="#about">About</a><a href="#research">Research</a><a href="#writing">Writing</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#honors">Honors &amp; talks</a>
     </nav>
     <a class="nav-contact" href="#contact">Connect</a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
   </div>
@@ -58,11 +59,18 @@ header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);border-b
    </aside>
   </div>
   <div class="hero-bottom">
+   <a class="metric blog-metric" href="#writing"><strong>1M+</strong><span>Technical blog views</span></a>
    <a class="metric" href="#publications"><strong>13</strong><span>Journal &amp; conference outputs</span></a>
    <a class="metric" href="#patents"><strong>22</strong><span>Listed U.S. patent records</span></a>
    <a class="metric" href="#patents" data-filter-target="Granted"><strong>7</strong><span>Granted U.S. patents</span></a>
    <a class="metric" href="#honors"><strong>14</strong><span>Honors &amp; awards</span></a>
   </div>
+ </div>
+</section>
+<section class="writing-section" id="writing" aria-labelledby="writing-title">
+ <div class="wrap writing-card">
+  <div class="writing-stat"><strong>1M+</strong><span>Cumulative blog views</span><small>350+ published posts</small></div>
+  <div class="writing-copy"><p class="kicker">Technical writing · Tistory</p><h2 id="writing-title">Engineering Insight.</h2><p>A technical knowledge archive covering battery modeling and management systems, AI and deep learning, scientific paper reviews, and practical engineering implementations.</p><a class="btn btn-main" href="https://limitsinx.tistory.com/" target="_blank" rel="noopener noreferrer">Visit my technical blog <span aria-hidden="true">↗</span></a></div>
  </div>
 </section>
 <section class="section" id="about">
@@ -186,7 +194,7 @@ header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);border-b
  <div class="wrap">
   <div class="section-head"><div><p class="kicker">Engineering beyond publications</p><h2>Other work.</h2></div></div>
   <div class="other">
-   <div><h3>Technical profiles</h3><ul class="other-list"><li><a href="https://github.com/JHyunjun" target="_blank" rel="noopener noreferrer">GitHub — research implementations</a><span>↗</span></li><li><a href="https://limitsinx.tistory.com" target="_blank" rel="noopener noreferrer">Engineering Insight — technical blog</a><span>↗</span></li><li><a href="https://kr.linkedin.com/in/hyunjun-jang-2824a61ba/en" target="_blank" rel="noopener noreferrer">LinkedIn — professional profile</a><span>↗</span></li></ul></div>
+   <div><h3>Technical profiles</h3><ul class="other-list"><li><a href="https://github.com/JHyunjun" target="_blank" rel="noopener noreferrer">GitHub — research implementations</a><span>↗</span></li><li><a href="https://limitsinx.tistory.com/" target="_blank" rel="noopener noreferrer">Engineering Insight — Tistory technical blog</a><span>1M+ views ↗</span></li><li><a href="https://kr.linkedin.com/in/hyunjun-jang-2824a61ba/en" target="_blank" rel="noopener noreferrer">LinkedIn — professional profile</a><span>↗</span></li></ul></div>
    <div><h3>Training &amp; credentials</h3><ul class="other-list"><li><span>Google Cloud Skills Boost — Create and Manage Google Cloud Resources</span><span>2022</span></li><li><span>Hyundai Motor Company — AI Master</span><span>2022</span></li><li><span>Asia Pacific Center for Theoretical Physics — 16th Science Communication School</span><span>2017</span></li></ul></div>
   </div>
  </div>
